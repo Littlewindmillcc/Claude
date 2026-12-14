@@ -75,3 +75,40 @@ Each carousel has 7 cards (card 1 per variant, cards 2 to 7 shared), Shop Now, t
 To finish A4 in Ads Manager, in ad set 3. Her & Mini - AUS: create each ad with the 4:5 image for Feed and the 9:16 image for Stories and Reels (placement customization), then paste the copy from the A4 table above. Do not run the 4:5 image alone: Meta's automatic 9:16 crop would cut off the on-image text.
 
 **Not checked.** Meta's creative listing returned errors, so I could not list creatives to look for stray duplicates; two earlier create calls had no visible result, so check the Creative library for any extra "R6" or "A4" entries.
+
+## New product ads N1 to N5, December 2026
+
+Five more ads, all created **PAUSED** on 2026-12-11. Each links to its own product page (not the Tully collection), because Albie, Penelope and the knit blankets are outside the Tully collection. Button: Shop Now. Images are real photos only; the blanket photos are real, propped bench shots. Wording rule: "designed", never "made".
+
+UTMs: N4, N1, N3 and N2 use `utm_source=meta&utm_medium=paid&utm_campaign=tully_launch&utm_content=<id>`. N5 (Retargeting) uses `utm_source=facebook&utm_medium=paid_social&utm_campaign=tully-retargeting&utm_content=n5_rust_blanket_4x5`. UTMs are set on each ad's creative, because `url_tags` on a standalone creative is not enabled for this app.
+
+| Ad | Ad set (ID) | Ad ID | Links to | Headline | Primary text |
+|---|---|---|---|---|---|
+| N4 Olive knit blanket | 1. Whole Family (120252622122040220) | 120253425429990220 | `/products/lwcc-knit-baby-blanket-olive-green` | Knit Baby Blanket – Olive Green | Our new knit baby blankets are here. Soft cotton knit, loved by little ones and rated 4.97 from 37 reviews. |
+| N1 Albie shirt in hat | 2. Blue Plaid Dad (120252622505080220) | 120253425436420220 | `/products/albie-gingham-sleeve-shirt` | The Albie Shirt | Deep red gingham for the little cowboy. A classic short-sleeve shirt, ready for the paddock and everything after it. |
+| N3 Penelope dress | 3. Her & Mini (120252623250010220) | 120253425676380220 | `/products/penelope-block-twirl-dress` | The Penelope Dress | Red gingham and florals, designed to twirl. The Penelope Block Twirl Dress is ready for the paddock. |
+| N5 Rust knit blanket | 4. Retargeting (120252623404650220) | 120253430360620220 | `/products/lwcc-knit-baby-blanket-rust` | Knit Baby Blanket – Rust | Still thinking about it? Our new Rust knit baby blanket is soft cotton knit, designed in Australia. |
+| N2 Albie on the fence | Broad AU (120252667132270220) | 120253430372480220 | `/products/albie-gingham-sleeve-shirt` | The Albie Shirt | Country shirts for hard-playing days. The Albie in deep red gingham, designed in Australia. |
+
+Image text and badges (4:5 and 9:16 of each are in Shopify Files as `lwcc-ad-N<n>-<name>_4x5` / `_9x16`):
+
+| Image | Eyebrow / headline | Badges |
+|---|---|---|
+| N1-albie-hat | THE ALBIE SHIRT / Deep red gingham, ready for the paddock. | 4.92 · 13 REVIEWS |
+| N2-albie-fence | Country shirts for hard-playing days. | AUSSIE DESIGNED |
+| N3-penelope (neck down, no face) | THE PENELOPE DRESS / Designed to twirl. | AUSSIE DESIGNED |
+| N4-blanket-olive | The new knit baby blanket. | AUSSIE DESIGNED, 4.97 · 37 REVIEWS |
+| N5-blanket-rust | Soft cotton knit. A gift worth keeping. | AUSSIE DESIGNED, 4.97 · 37 REVIEWS |
+
+Blanket reviews are shared across colours (confirmed by the owner), so the 4.97 from 37 badge is used on both.
+
+Meta image hashes (4:5): N4 `517b39a0bd24555dcee766c7897ed90f`, N1 `04b093cfc6e5ecc4c831e8b3e41ece90`, N3 `b265f0b4420b7b0d8909d216169ace6f`, N5 `96500c0f3f7fd5b7bc8597d8d0df007e`, N2 `9ad656fcb98580c5f65d8264a324537d`.
+
+**Still manual.** The 9:16 versions are not on the ads (placement customization is not available through the connector). Add them in Ads Manager for Stories and Reels, or those placements will crop the 4:5.
+
+**Before switching on.**
+1. Preview each ad on Feed and Instagram.
+2. Stock as at 11 Dec, which will have moved: Penelope has no size 6, 12 or 14; Albie has no size 1, 3 or 6 and only 1 in size 4. Blankets: Olive 35, Rust 34.
+3. The Broad AU ad set (120252667132270220) is paused, so N2 will not deliver until that ad set is on too.
+4. Ratings: Albie 4.92 · 13, Penelope 5.0 · 5, blankets 4.97 · 37. Re-pull before launch.
+5. N1 to N5 were not previewed in Meta, and the Creative library was not checked for stray duplicates from the earlier R4 to R6 attempts.
