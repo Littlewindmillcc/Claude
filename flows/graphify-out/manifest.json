@@ -1,0 +1,74 @@
+{
+  "01-welcome/email-1-welcome.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.7491865,
+    "ast_hash": "3e02fd8fb4b020d51e2e2af29046b41f",
+    "semantic_hash": "3e02fd8fb4b020d51e2e2af29046b41f"
+  },
+  "01-welcome/email-2-bestsellers.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.7491965,
+    "ast_hash": "06e87112983107ceaae7b793d90fbfb5",
+    "semantic_hash": "06e87112983107ceaae7b793d90fbfb5"
+  },
+  "01-welcome/email-3-reminder.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.7491987,
+    "ast_hash": "966b22b071cf8dc5f68c4c7df7af2cc3",
+    "semantic_hash": "966b22b071cf8dc5f68c4c7df7af2cc3"
+  },
+  "02-abandoned-cart/email-1-reminder.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.7492027,
+    "ast_hash": "c1b3a32bf016518d6e12b6bcf82b2b63",
+    "semantic_hash": "c1b3a32bf016518d6e12b6bcf82b2b63"
+  },
+  "02-abandoned-cart/email-2-social-proof.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.7492046,
+    "ast_hash": "e2a6647366a2fdb63c7712e03fa9b552",
+    "semantic_hash": "e2a6647366a2fdb63c7712e03fa9b552"
+  },
+  "02-abandoned-cart/email-3-last-chance.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.7492058,
+    "ast_hash": "e4ffec6f35a85c01590d8460223d56c6",
+    "semantic_hash": "e4ffec6f35a85c01590d8460223d56c6"
+  },
+  "03-post-purchase/email-1-thank-you.html": {
+    "mtime": 1797777564.6911175,
+    "seen": 1797867874.7492068,
+    "ast_hash": "9c5da75052cf8fa7de011d82623776be",
+    "semantic_hash": "9c5da75052cf8fa7de011d82623776be"
+  },
+  "03-post-purchase/email-2-review-request.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.749208,
+    "ast_hash": "5d2b94fab2201c01b7973e2895fb2439",
+    "semantic_hash": "5d2b94fab2201c01b7973e2895fb2439"
+  },
+  "04-win-back/email-1-we-missed-you.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.749209,
+    "ast_hash": "40aaa2c528fe62501c5db05d1e68ceb3",
+    "semantic_hash": "40aaa2c528fe62501c5db05d1e68ceb3"
+  },
+  "04-win-back/email-2-final-offer.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.74921,
+    "ast_hash": "0df3c50894a83ab88f62853d14610740",
+    "semantic_hash": "0df3c50894a83ab88f62853d14610740"
+  },
+  "05-vip-loyalty/email-1-thank-you-gift.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.7492106,
+    "ast_hash": "808a191353d2fbd641b81f20feba7e08",
+    "semantic_hash": "808a191353d2fbd641b81f20feba7e08"
+  },
+  "05-vip-loyalty/email-2-early-access.html": {
+    "mtime": 1797777565.8634622,
+    "seen": 1797867874.7492142,
+    "ast_hash": "b1b2244a4882efcceb7877daf38cb7d3",
+    "semantic_hash": "b1b2244a4882efcceb7877daf38cb7d3"
+  }
+}
