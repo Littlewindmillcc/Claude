@@ -1,6 +1,6 @@
 # Email flows — assets and testing
 
-This README documents the image placeholders used in the welcome flow templates and provides a short testing checklist for importing these templates into Klaviyo (or another ESP).
+This README documents the image placeholders used across all the flow templates (welcome, abandoned-cart, post-purchase, win-back, VIP loyalty) and provides a short testing checklist for importing these templates into Klaviyo (or another ESP).
 
 Required template variables
 
@@ -12,11 +12,13 @@ Placeholder → original image mapping
 
 These placeholder filenames map to the original embedded images in the templates. Upload the appropriate image files to your CDN or asset host and set `ASSET_BASE_URL` to the host root (for example: `https://cdn.yourdomain.com`).
 
-- `email/header-bg.png` — decorative header background used in the top section (CSS background-image).
-- `email/header-logo.png` — the logo image shown in the header.
+- `email/header-bg.png` — decorative header background used in the top section (CSS background-image). Shared by every template.
+- `email/header-logo.png` — the logo image shown in the header. Shared by every template (each template sets its own `width` on the `<img>` tag).
 - `email/hero-welcome.png` — hero/feature image used in the welcome email.
 - `email/hero-bestsellers.png` — hero/feature image used in the bestsellers email (if you choose to use a separate image).
-- `email/footer-decor.png` — decorative image in the footer.
+- `email/footer-decor.png` — larger decorative footer image used in the welcome and bestsellers emails.
+- `email/footer-icon.png` — smaller decorative footer icon (24×22) used in the other 10 templates (abandoned-cart, post-purchase, win-back, VIP loyalty, and the welcome reminder email).
+- `email/hero-badge.png` — shared feature/badge image (150px) used in the post-purchase thank-you, win-back "we missed you", and VIP thank-you-gift emails.
 - `email/product-1.png`, `email/product-2.png`, `email/product-3.png` — product imagery used in the bestsellers layout (if you want product thumbnails; the templates use colored blocks but you can swap images here).
 
 How to set `ASSET_BASE_URL` in Klaviyo
