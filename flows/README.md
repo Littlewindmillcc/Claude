@@ -10,16 +10,19 @@ Required template variables
 
 Placeholder → original image mapping
 
-These placeholder filenames map to the original embedded images in the templates. Upload the appropriate image files to your CDN or asset host and set `ASSET_BASE_URL` to the host root (for example: `https://cdn.yourdomain.com`).
+These placeholder filenames map to the original embedded images in the templates. Four are now live on Shopify's CDN (Content → Files) and hardcoded directly into every template that uses them — `{{ ASSET_BASE_URL }}` is no longer used for these four:
 
-- `email/header-bg.png` — decorative header background used in the top section (CSS background-image). Shared by every template.
-- `email/header-logo.png` — the logo image shown in the header. Shared by every template (each template sets its own `width` on the `<img>` tag).
-- `email/hero-welcome.png` — hero/feature image used in the welcome email.
-- `email/hero-bestsellers.png` — hero/feature image used in the bestsellers email (if you choose to use a separate image).
-- `email/footer-decor.png` — larger decorative footer image used in the welcome and bestsellers emails.
-- `email/footer-icon.png` — smaller decorative footer icon (24×22) used in the other 10 templates (abandoned-cart, post-purchase, win-back, VIP loyalty, and the welcome reminder email).
-- `email/hero-badge.png` — shared feature/badge image (150px) used in the post-purchase thank-you, win-back "we missed you", and VIP thank-you-gift emails.
-- `email/product-1.png`, `email/product-2.png`, `email/product-3.png` — product imagery used in the bestsellers layout (if you want product thumbnails; the templates use colored blocks but you can swap images here).
+- `email/header-bg.png` — decorative header background used in the top section (CSS background-image). Shared by every template. **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/header-bg.png?v=1798372904`
+- `email/header-logo.png` — the logo image shown in the header. Shared by every template (each template sets its own `width` on the `<img>` tag). **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/header-logo_19674424-0fbf-4f97-841e-b198c9b56ec2.png?v=1798601775`
+- `email/footer-icon.png` — smaller decorative footer icon (24×22) used in 10 templates (abandoned-cart, post-purchase, win-back, VIP loyalty, and the welcome reminder email). **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/footer-icon.png?v=1798601808`
+- `email/hero-badge.png` — shared feature/badge image (150px) used in the post-purchase thank-you, win-back "we missed you", and VIP thank-you-gift emails. **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/hero-badge.png?v=1798601839`
+
+The remaining placeholders still need their image uploaded and still use `{{ ASSET_BASE_URL }}` — set that variable to your CDN root (for example: `https://cdn.yourdomain.com`), or upload them to Shopify Files too and hardcode the resulting URL the same way as the four above:
+
+- `email/hero-welcome.png` — hero/feature image used in the welcome email. **Not yet uploaded.**
+- `email/hero-bestsellers.png` — hero/feature image used in the bestsellers email (if you choose to use a separate image). **Not yet uploaded; optional.**
+- `email/footer-decor.png` — larger decorative footer image used in the welcome and bestsellers emails. **Not yet uploaded.**
+- `email/product-1.png`, `email/product-2.png`, `email/product-3.png` — product imagery used in the bestsellers layout (if you want product thumbnails; the templates use colored blocks but you can swap images here). **Not yet uploaded; optional.**
 
 How to set `ASSET_BASE_URL` in Klaviyo
 
