@@ -4,35 +4,33 @@ This README documents the image placeholders used across all the flow templates 
 
 Required template variables
 
-- `ASSET_BASE_URL` — base URL where email images are hosted. Example usage in templates: `{{ ASSET_BASE_URL }}/email/header-logo.png`.
 - `organization.unsubscribe_link` — unsubscribe link placeholder used in the templates. Confirm this matches your Klaviyo variable (or replace with the correct Klaviyo variable).
 - `organization.manage_preferences` — manage preferences link placeholder. Confirm or replace to match your ESP.
 
+(`ASSET_BASE_URL` is no longer used — every image is hardcoded to its live Shopify CDN URL. See below if you move hosts and need it again.)
+
 Placeholder → original image mapping
 
-These placeholder filenames map to the original embedded images in the templates. Four are now live on Shopify's CDN (Content → Files) and hardcoded directly into every template that uses them — `{{ ASSET_BASE_URL }}` is no longer used for these four:
+All image references in every template are now live on Shopify's CDN (Content → Files) and hardcoded directly — no template uses `{{ ASSET_BASE_URL }}` any more:
 
 - `email/header-bg.png` — decorative header background used in the top section (CSS background-image). Shared by every template. **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/header-bg.png?v=1798372904`
 - `email/header-logo.png` — the logo image shown in the header. Shared by every template (each template sets its own `width` on the `<img>` tag). **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/header-logo_19674424-0fbf-4f97-841e-b198c9b56ec2.png?v=1798601775`
-- `email/footer-icon.png` — smaller decorative footer icon (24×22) used in 10 templates (abandoned-cart, post-purchase, win-back, VIP loyalty, and the welcome reminder email). **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/footer-icon.png?v=1798601808`
-- `email/hero-badge.png` — shared feature/badge image (150px) used in the post-purchase thank-you, win-back "we missed you", and VIP thank-you-gift emails. **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/hero-badge.png?v=1798601839`
+- `email/footer-icon.png` — smaller decorative footer icon (24×22) used in 10 templates (abandoned-cart, post-purchase, win-back, VIP loyalty, and the welcome reminder email), **and** reused as the welcome and bestsellers emails' footer image (see note below). **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/footer-icon.png?v=1798601808`
+- `email/hero-badge.png` — shared feature/badge image (150px) used in the post-purchase thank-you, win-back "we missed you", and VIP thank-you-gift emails, **and** reused as the welcome email's hero image (see note below). **Live:** `https://cdn.shopify.com/s/files/1/2077/4009/files/hero-badge.png?v=1798601839`
 
-The remaining placeholders still need their image uploaded and still use `{{ ASSET_BASE_URL }}` — set that variable to your CDN root (for example: `https://cdn.yourdomain.com`), or upload them to Shopify Files too and hardcode the resulting URL the same way as the four above:
+**Note on the welcome and bestsellers emails:** earlier drafts of this README listed separate `hero-welcome.png`, `hero-bestsellers.png`, and `footer-decor.png` placeholders, implying these two emails had their own unique hero/footer artwork. They never did — checked against every commit in git history, these two templates always embedded the exact same `hero-badge.png` / `footer-icon.png` bytes as every other template. Those names were introduced during an earlier migration and the distinct artwork they imply was never created. If you want a unique hero image for the welcome and/or bestsellers emails, design one and swap the `<img src="...">` in `01-welcome/email-1-welcome.html` (hero) and `01-welcome/email-2-bestsellers.html` / `email-1-welcome.html` (footer) to point at it.
 
-- `email/hero-welcome.png` — hero/feature image used in the welcome email. **Not yet uploaded.**
-- `email/hero-bestsellers.png` — hero/feature image used in the bestsellers email (if you choose to use a separate image). **Not yet uploaded; optional.**
-- `email/footer-decor.png` — larger decorative footer image used in the welcome and bestsellers emails. **Not yet uploaded.**
-- `email/product-1.png`, `email/product-2.png`, `email/product-3.png` — product imagery used in the bestsellers layout (if you want product thumbnails; the templates use colored blocks but you can swap images here). **Not yet uploaded; optional.**
+The optional product-thumbnail placeholders below are unused by any template today (the bestsellers layout uses colored blocks instead) and have never had corresponding images:
 
-How to set `ASSET_BASE_URL` in Klaviyo
+- `email/product-1.png`, `email/product-2.png`, `email/product-3.png` — product imagery for the bestsellers layout, if you want product thumbnails instead of colored blocks. **Not created; optional.**
 
-In Klaviyo templates you can set a variable near the top of the template (or use your account-level variable substitution):
+If you move image hosting off Shopify later
+
+Every `src`/`background-image` in these templates is now a hardcoded `https://cdn.shopify.com/...` URL (Option B below). To move to a different CDN, either find-and-replace each hardcoded URL directly, or reintroduce `{{ ASSET_BASE_URL }}`:
 
 ```
 {% assign ASSET_BASE_URL = "https://cdn.yourdomain.com" %}
 ```
-
-Then use `{{ ASSET_BASE_URL }}/email/header-logo.png` in `src` attributes.
 
 Testing checklist (before sending to customers)
 
@@ -50,11 +48,6 @@ Testing checklist (before sending to customers)
    - Verify background images and rounded buttons in Outlook desktop (mso), and dark-mode rendering on iOS/Gmail.
 7. Linting
    - Run the HTML through a pre-send linter (Premailer, Juice) to inline critical styles and confirm compatibility.
-
-How to replace placeholders with real URLs
-
-- Option A (templated variable): keep `{{ ASSET_BASE_URL }}` and set that variable in the Klaviyo template (recommended).
-- Option B (absolute URLs): replace `{{ ASSET_BASE_URL }}/email/header-logo.png` with `https://cdn.yourdomain.com/email/header-logo.png` directly in the HTML.
 
 Notes & recommendations
 
